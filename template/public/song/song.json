@@ -1,0 +1,177 @@
+{
+ "title": "Contoh Lagu",
+ "artist": "Contoh Artis",
+ "audio": "song/audio.wav",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 12.5,
+ "fadeIn": 0.6,
+ "fadeOut": 1.0,
+ "style": {
+  "bg": "#0E0B1F",
+  "bg2": "#2A1F55",
+  "fg": "#F4EEDC",
+  "accent": "#FFB547",
+  "accent2": "#FF5C8A",
+  "heroFont": "Hero",
+  "bodyFont": "Body",
+  "grain": true
+ },
+ "beats": [
+  0.5,
+  1.0,
+  1.5,
+  2.0,
+  2.5,
+  3.0,
+  3.5,
+  4.0,
+  4.5,
+  5.0,
+  5.5,
+  6.0,
+  6.5,
+  7.0,
+  7.5,
+  8.0,
+  8.5,
+  9.0,
+  9.5,
+  10.0,
+  10.5,
+  11.0,
+  11.5,
+  12.0,
+  12.5,
+  13.0,
+  13.5,
+  14.0,
+  14.5,
+  15.0
+ ],
+ "downbeats": [
+  0.5,
+  2.5,
+  4.5,
+  6.5,
+  8.5,
+  10.5,
+  12.5,
+  14.5
+ ],
+ "lines": [
+  {
+   "text": "Ini contoh baris pertama",
+   "start": 1.0,
+   "end": 3.4,
+   "words": [
+    {
+     "w": "Ini",
+     "t": 1.0
+    },
+    {
+     "w": "contoh",
+     "t": 1.4
+    },
+    {
+     "w": "baris",
+     "t": 1.8
+    },
+    {
+     "w": "pertama",
+     "t": 2.2
+    }
+   ],
+   "hero": [
+    "PERTAMA"
+   ],
+   "entry": "mask",
+   "element": "ring"
+  },
+  {
+   "text": "Kata besar jatuh di sini",
+   "start": 3.6,
+   "end": 6.0,
+   "words": [
+    {
+     "w": "Kata",
+     "t": 3.6
+    },
+    {
+     "w": "besar",
+     "t": 3.92
+    },
+    {
+     "w": "jatuh",
+     "t": 4.24
+    },
+    {
+     "w": "di",
+     "t": 4.56
+    },
+    {
+     "w": "sini",
+     "t": 4.88
+    }
+   ],
+   "hero": [
+    "BESAR"
+   ],
+   "entry": "slam",
+   "element": "burst"
+  },
+  {
+   "text": "Pelan pelan muncul",
+   "start": 6.2,
+   "end": 8.6,
+   "words": [
+    {
+     "w": "Pelan",
+     "t": 6.2
+    },
+    {
+     "w": "pelan",
+     "t": 6.73
+    },
+    {
+     "w": "muncul",
+     "t": 7.27
+    }
+   ],
+   "hero": [
+    "PELAN"
+   ],
+   "entry": "blur",
+   "element": "wave"
+  },
+  {
+   "text": "Ganti dengan lirik kamu",
+   "start": 8.8,
+   "end": 11.4,
+   "words": [
+    {
+     "w": "Ganti",
+     "t": 8.8
+    },
+    {
+     "w": "dengan",
+     "t": 9.25
+    },
+    {
+     "w": "lirik",
+     "t": 9.7
+    },
+    {
+     "w": "kamu",
+     "t": 10.15
+    }
+   ],
+   "hero": [
+    "LIRIK"
+   ],
+   "entry": "letters",
+   "element": "card"
+  }
+ ]
+}
